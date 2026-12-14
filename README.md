@@ -16,7 +16,7 @@
 | :--- | :--- | :--- |
 | **1. Üye** | **Sümeyye Öztürk** — `24120205030` | 7 alanlı paralel veri setinin oluşturulması, Unicode NFC & Türkçe İ/ı ön işleme, sızıntısız Train/Val/Test (%80/%10/%10) bölme, EDA görselleştirmeleri, BLEU-4/chrF/CER/WER metrikleri, Vanilla Baseline kıyaslaması ve kategorize hata analizi |
 | **2. Üye** | **Güneş Özkurt** — `24120205018` | Karakter sözlüğü, Vanilla Seq2Seq, UniGRU + Attention ve BiGRU + Bahdanau Attention mimarisi (PyTorch), eğitim boru hattı (Cross-Entropy, Adam, Teacher Forcing, Gradient Clipping), kayıp eğrileri, Attention ısı haritaları ve Gradio canlı demo arayüzü |
-| **Ortak** | **Sümeyye Öztürk & Güneş Özkurt** | Kod inceleme, GitHub deposu düzeni, Proje Raporu (`BIL485_Proje_Raporu.md`) ve 10 sunum (`BIL485_Sunum.pptx`) |
+| **Ortak** | **Sümeyye Öztürk & Güneş Özkurt** | Kod inceleme, GitHub deposu düzeni, Proje Raporu (`BIL485_Proje_Raporu.md`) ve sunum (`BIL485_Sunum.pptx`) |
 
 ---
 
