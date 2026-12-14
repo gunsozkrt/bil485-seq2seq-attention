@@ -24,7 +24,7 @@
 
 ```text
 bil485-seq2seq-attention/
-├── BIL485_Seq2Seq_Attention.ipynb   # Tüm proje (veri, EDA, 3 model, eğitim, test, hata analizi + Gradio canlı demo)
+├── bil485_seq2seq_Attention.ipynb   # Tüm proje (veri, EDA, 3 model, eğitim, test, hata analizi + Gradio canlı demo)
 ├── BIL485_Proje_Raporu.md           # Ayrıntılı proje raporu
 ├── BIL485_Sunum.pptx                # 10 slaytlık dönem projesi sunumu
 ├── figures/                         # Rapor ve sunumdaki 7 yüksek çözünürlüklü grafik
@@ -68,7 +68,7 @@ bil485-seq2seq-attention/
 
 ## Nasıl Çalıştırılır? (Google Colab — Tek Dosya)
 
-1. Yukarıdaki **Open In Colab** rozetine tıklayın (veya `BIL485_Seq2Seq_Attention.ipynb` dosyasını [Google Colab](https://colab.research.google.com) üzerinde açın).
+1. Yukarıdaki **Open In Colab** rozetine tıklayın (veya `bil485_seq2seq_attention.ipynb` dosyasını [Google Colab](https://colab.research.google.com) üzerinde açın).
 2. Üst menüden **Çalışma Zamanı → Çalışma zamanı türünü değiştir → T4 GPU** seçin.
 3. **Çalışma Zamanı → Tümünü Çalıştır (Run All)** seçeneğine tıklayın.
 4. Son hücre çalıştığında oluşan **Gradio canlı demo linki** üzerinden modeli anlık olarak test edebilirsiniz.
